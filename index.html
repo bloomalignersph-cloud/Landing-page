@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <!-- Meta Pixel Code --><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '1247167480687366'); fbq('track', 'PageView');</script><noscript> <img height="1" width="1" src="https://www.facebook.com/tr?id=1247167480687366&ev=PageView&noscript=1"/></noscript><!-- End Meta Pixel Code --> 
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloomAligner PH | Premium Clear Aligner Philippines</title>
+    <style>
+        :root {
+            --bloom-blue: #0076be;
+            --bloom-dark: #004a7c;
+            --bloom-grey: #58595b;
+            --light-bg: #f4f7f6;
+            --powder-blue: #B0E0E6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--bloom-grey);
+            background-color: white; /* Changed to white for a cleaner look */
+        }
+
+        /* Click-to-Call Bar */
+        .contact-bar {
+            background-color: var(--bloom-blue);
+            text-align: center;
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .phone-link {
+            color: white;
+            text-decoration: none;
+            font-size: 0.95em;
+            font-weight: bold;
+            letter-spacing: 1px;
+            display: block;
+            width: 100%;
+        }
+
+        header {
+            background: white;
+            padding: 25px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--bloom-blue);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            letter-spacing: 1px;
+            color: var(--bloom-grey);
+        }
+
+        .hero {
+            /* Professional gradient from brand blue to powder blue */
+            background: linear-gradient(135deg, var(--bloom-blue) 0%, var(--powder-blue) 100%);
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        h2 {
+            color: var(--bloom-blue);
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 40px;
+            font-size: 1.8rem;
+        }
+
+        /* Clinical Results Gallery */
+        .results-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+        }
+
+        .result-item {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .result-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .result-item img {
+            width: 100%;
+            border-radius: 8px;
+            display: block;
+        }
+
+        .cta-section {
+            background: var(--bloom-blue);
+            color: white;
+            text-align: center;
+            padding: 60px 20px 70px;
+        }
+
+        .cta-section h2 {
+            color: white;
+        }
+
+        .cta-section > p {
+            font-size: 1.05rem;
+            opacity: 0.95;
+            max-width: 600px;
+            margin: 0 auto 35px;
+        }
+
+        /* Embedded form card */
+        .form-card {
+            background: white;
+            border-radius: 14px;
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 10px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+            overflow: hidden;
+        }
+
+        .form-card iframe {
+            width: 100%;
+            border: none;
+            display: block;
+            min-height: 750px;
+        }
+
+        .btn {
+            background: white;
+            color: var(--bloom-blue);
+            padding: 18px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.3s;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            background: var(--powder-blue);
+            color: var(--bloom-dark);
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            background: #fafafa;
+            color: var(--bloom-grey);
+        }
+
+        .footer-contact {
+            color: var(--bloom-blue);
+            font-weight: bold;
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            display: block;
+            text-decoration: none;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            .results-gallery {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .contact-bar {
+                background-color: var(--bloom-dark); /* More contrast on mobile */
+            }
+            .form-card {
+                border-radius: 10px;
+                padding: 6px;
+            }
+            .form-card iframe {
+                min-height: 900px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contact-bar">
+        <a href="tel:09673804773" class="phone-link">
+            📞 CLICK TO CALL: 0967 380 4773
+        </a>
+    </div>
+
+    <header>
+        <h1>bloomaligner <span style="color:var(--bloom-blue)">PH</span></h1>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h1>Designed in France<br>For<br>Filipino Smiles</h1>
+            <p>Advanced Clear Aligner Solutions</p>
+        </div>
+    </section>
+
+    <div class="container">
+
+
+
+    <section style="background: #f8f9fa; padding: 60px 20px; border-bottom: 1px solid #eee;">
+        <div style="max-width: 900px; margin: auto; text-align: center;">
+            <h2 style="margin-bottom: 15px; color: var(--bloom-blue);">The BloomAligner Studio Protocol</h2>
+            <p style="font-size: 1.1rem; color: #444; margin-bottom: 40px; line-height: 1.6; font-weight: 400;">
+                We aren't just a manufacturer; we are your <strong>clinical operations partner</strong>. 
+                From the moment you upload to our French Lab to the day the case arrives at your clinic, we bridge the gap with European precision and local reliability.
+            </p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                <div style="padding: 25px; border: 1px solid #e0e0e0; border-radius: 12px; background: white; box-shadow: 0 4px 6px rgba(0,0,0,0.02);">
+                    <div style="font-size: 2rem; margin-bottom: 10px;">🔬</div>
+                    <h3 style="color: var(--bloom-blue); margin: 10px 0; font-size: 1.1rem;">Lab-Grade Quality</h3>
+                    <p style="font-size: 0.9rem; color: #666;">EU-standard materials manufactured under strict safety protocols. No sub-par imports.</p>
+                </div>
+                <div style="padding: 25px; border: 1px solid #e0e0e0; border-radius: 12px; background: white; box-shadow: 0 4px 6px rgba(0,0,0,0.02);">
+                    <div style="font-size: 2rem; margin-bottom: 10px;">📐</div>
+                    <h3 style="color: var(--bloom-blue); margin: 10px 0; font-size: 1.1rem;">Specialist Planning</h3>
+                    <p style="font-size: 0.9rem; color: #666;">Orthodontist-led biomechanics. We help you with case selection and treatment predictability.</p>
+                </div>
+                <div style="padding: 40px 25px; border: 1px solid #e0e0e0; background: white; transition: 0.4s;">
+                    <div style="font-size: 2rem; margin-bottom: 15px; filter: sepia(1);">💎</div>
+                    <h3 style="color: var(--onyx); margin: 15px 0; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 3px;">Superior Aesthetics</h3>
+                    <p style="font-size: 0.85rem; color: var(--stone); font-weight: 300;">Advanced French engineering minimizes the need for bulky attachments. Achieve predictable results with a cleaner, more discreet treatment profile.</p>
+                </div>
+                
+                <div style="padding: 25px; border: 1px solid #e0e0e0; border-radius: 12px; background: white; box-shadow: 0 4px 6px rgba(0,0,0,0.02);">
+                    <div style="font-size: 2rem; margin-bottom: 10px;">🚚</div>
+                    <h3 style="color: var(--bloom-blue); margin: 10px 0; font-size: 1.1rem;">Ready for PH Clinics</h3>
+                    <p style="font-size: 0.9rem; color: #666;">We handle the logistics and customs. Direct delivery so you can focus on your patients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <div class="container">
+        <h2>Clinical Transformations</h2>
+        
+        <div class="results-gallery">
+            <div class="result-item"><img src="bloom case 11.jpeg" alt="Case 11"></div>
+            <div class="result-item"><img src="bloom case 10.jpeg" alt="Case 10"></div>
+            <div class="result-item"><img src="bloom case 9.jpeg" alt="Case 9"></div>
+            <div class="result-item"><img src="bloom case 8.jpeg" alt="Case 8"></div>
+            <div class="result-item"><img src="bloom csae 7.jpeg" alt="Case 7"></div>
+            <div class="result-item"><img src="bloom case 6.jpeg" alt="Case 6"></div>
+           
+        </div>
+    </div>
+
+    <section class="cta-section" id="apply">
+        <h2>Become a Partner Clinic</h2>
+        <p>Fill out your clinic details below and our team will reach out to get you onboarded with BloomAligner.</p>
+
+        <div class="form-card">
+            <iframe
+                id="JotFormIFrame-261748560543058"
+                title="Clinic Contact Details"
+                onload="window.parent.scrollTo(0,0)"
+                allowtransparency="true"
+                allow="geolocation; microphone; camera; fullscreen"
+                src="https://form.jotform.com/261748560543058"
+                frameborder="0"
+                scrolling="no"
+            ></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <a href="tel:09673804773" class="footer-contact">Call or Message: 0967 380 4773</a>
+        <p>&copy; 2026 bloomaligner Philippines | Orthodontist-Led Treatment Planning</p>
+    </footer>
+
+    <script type="text/javascript" src="https://www.jotform.com/s/umd/latest/for-form-embed-handler.js"></script>
+    <script>
+        if (window.jotformEmbedHandler) {
+            window.jotformEmbedHandler("iframe[id='JotFormIFrame-261748560543058']", "https://form.jotform.com/");
+        }
+    </script>
+
+</body>
+</html>
